@@ -1,0 +1,2246 @@
+{
+"CTH": {
+"n": "Catholic Church",
+"t": "CATH",
+"u": 0,
+"size": 61858137
+},
+"NOND": {
+"n": "Non-denominational",
+"t": "EVAN",
+"u": 0,
+"size": 21095641
+},
+"SBC": {
+"n": "Southern Baptist Convention",
+"t": "EVAN",
+"u": 0,
+"size": 15442908
+},
+"LDS": {
+"n": "Church of Jesus Christ of Latter-day Saints, The",
+"t": "OTH",
+"u": 0,
+"size": 6869999
+},
+"UMC": {
+"n": "United Methodist Church, The",
+"t": "MPRT",
+"u": 0,
+"size": 5500783
+},
+"MSLM": {
+"n": "Muslim estimate",
+"t": "OTH",
+"u": 0,
+"size": 4453908
+},
+"JW": {
+"n": "Jehovah's Witnesses",
+"t": "OTH",
+"u": 0,
+"size": 3077263
+},
+"AGC": {
+"n": "Assemblies of God, General Council of the",
+"t": "EVAN",
+"u": 0,
+"size": 3032658
+},
+"ELCA": {
+"n": "Evangelical Lutheran Church in America",
+"t": "MPRT",
+"u": 0,
+"size": 2677920
+},
+"NMBC": {
+"n": "National Missionary Baptist Convention, Inc.",
+"t": "BPRT",
+"u": 0,
+"size": 2428820
+},
+"LCMS": {
+"n": "Lutheran Church--Missouri Synod",
+"t": "EVAN",
+"u": 0,
+"size": 1622410
+},
+"NBC": {
+"n": "National Baptist Convention, USA, Inc.",
+"t": "BPRT",
+"u": 0,
+"size": 1567741
+},
+"EC": {
+"n": "Episcopal Church",
+"t": "MPRT",
+"u": 0,
+"size": 1418946
+},
+"CCCC": {
+"n": "Christian Churches and Churches of Christ",
+"t": "EVAN",
+"u": 0,
+"size": 1379041
+},
+"CHCH": {
+"n": "Churches of Christ",
+"t": "EVAN",
+"u": 0,
+"size": 1351215
+},
+"SDAC": {
+"n": "Seventh-day Adventist Church",
+"t": "EVAN",
+"u": 0,
+"size": 1339830
+},
+"PC": {
+"n": "Presbyterian Church (U.S.A.)",
+"t": "MPRT",
+"u": 0,
+"size": 1273975
+},
+"ABC": {
+"n": "American Baptist Churches in the USA",
+"t": "MPRT",
+"u": 0,
+"size": 1259804
+},
+"AME": {
+"n": "African Methodist Episcopal Church",
+"t": "BPRT",
+"u": 0,
+"size": 1059508
+},
+"GMC": {
+"n": "Global Methodist Church",
+"t": "EVAN",
+"u": 0,
+"size": 1023438
+},
+"OJUD": {
+"n": "Orthodox Judaism",
+"t": "OTH",
+"u": 0,
+"size": 941480
+},
+"CGC": {
+"n": "Church of God in Christ",
+"t": "BPRT",
+"u": 0,
+"size": 920429
+},
+"CGCT": {
+"n": "Church of God (Cleveland, Tennessee)",
+"t": "EVAN",
+"u": 0,
+"size": 868110
+},
+"NAZ": {
+"n": "Church of the Nazarene",
+"t": "EVAN",
+"u": 0,
+"size": 860404
+},
+"HINT": {
+"n": "Hindu, Traditional Temples",
+"t": "OTH",
+"u": 0,
+"size": 831229
+},
+"UCC": {
+"n": "United Church of Christ",
+"t": "MPRT",
+"u": 0,
+"size": 818402
+},
+"XUMC": {
+"n": "Former UMC congregations (independent and other)",
+"t": "EVAN",
+"u": 0,
+"size": 775237
+},
+"RFRM": {
+"n": "Reform Judaism",
+"t": "OTH",
+"u": 0,
+"size": 662104
+},
+"UPCI": {
+"n": "United Pentecostal Church International",
+"t": "EVAN",
+"u": 0,
+"size": 600001
+},
+"MAHBUD": {
+"n": "Buddhism, Mahayana",
+"t": "OTH",
+"u": 0,
+"size": 549344
+},
+"HINYM": {
+"n": "Hindu, Yoga and Meditation Centers",
+"t": "OTH",
+"u": 0,
+"size": 437115
+},
+"CGAI": {
+"n": "Church of God (Anderson, Indiana)",
+"t": "EVAN",
+"u": 0,
+"size": 422722
+},
+"CJUD": {
+"n": "Conservative Judaism",
+"t": "OTH",
+"u": 0,
+"size": 417316
+},
+"CMA": {
+"n": "Christian and Missionary Alliance, The",
+"t": "EVAN",
+"u": 0,
+"size": 414360
+},
+"WELS": {
+"n": "Wisconsin Evangelical Lutheran Synod",
+"t": "EVAN",
+"u": 0,
+"size": 408259
+},
+"PCA": {
+"n": "Presbyterian Church in America",
+"t": "EVAN",
+"u": 0,
+"size": 398785
+},
+"GRK": {
+"n": "Greek Orthodox Archdiocese of America",
+"t": "ORTH",
+"u": 0,
+"size": 375117
+},
+"CCDC": {
+"n": "Christian Church (Disciples of Christ)",
+"t": "MPRT",
+"u": 0,
+"size": 370208
+},
+"FOUR": {
+"n": "Foursquare Gospel, International Church of the",
+"t": "EVAN",
+"u": 0,
+"size": 363626
+},
+"EFCA": {
+"n": "Evangelical Free Church of America, The",
+"t": "EVAN",
+"u": 0,
+"size": 330005
+},
+"WES": {
+"n": "Wesleyan Church, The",
+"t": "EVAN",
+"u": 0,
+"size": 321305
+},
+"AMSH": {
+"n": "Amish groups, undifferentiated",
+"t": "EVAN",
+"u": 0,
+"size": 320625
+},
+"AMEZ": {
+"n": "African Methodist Episcopal Zion Church",
+"t": "BPRT",
+"u": 0,
+"size": 301360
+},
+"THBUD": {
+"n": "Buddhism, Theravada",
+"t": "OTH",
+"u": 0,
+"size": 291413
+},
+"CME": {
+"n": "Christian Methodist Episcopal Church",
+"t": "BPRT",
+"u": 0,
+"size": 267758
+},
+"PNBC": {
+"n": "Progressive National Baptist Convention, Inc.",
+"t": "BPRT",
+"u": 0,
+"size": 254571
+},
+"SIKH": {
+"n": "Sikh",
+"t": "OTH",
+"u": 0,
+"size": 249999
+},
+"FGCAI": {
+"n": "ARDA code FGCAI (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 240878
+},
+"NBCA": {
+"n": "National Baptist Convention of America, Inc.",
+"t": "BPRT",
+"u": 0,
+"size": 225776
+},
+"CW": {
+"n": "Converge Worldwide/Baptist General Conference",
+"t": "EVAN",
+"u": 0,
+"size": 220002
+},
+"UUA": {
+"n": "Unitarian Universalist Association of Congregations",
+"t": "OTH",
+"u": 0,
+"size": 201541
+},
+"VAJBUD": {
+"n": "Buddhism, Vajrayana",
+"t": "OTH",
+"u": 0,
+"size": 200039
+},
+"LCMC": {
+"n": "Lutheran Congregations in Mission for Christ",
+"t": "EVAN",
+"u": 0,
+"size": 194144
+},
+"COPT": {
+"n": "Coptic Orthodox Church",
+"t": "ORTH",
+"u": 0,
+"size": 179155
+},
+"BFUSA": {
+"n": "Baha'i Faith",
+"t": "OTH",
+"u": 0,
+"size": 178727
+},
+"RCA": {
+"n": "Reformed Church in America",
+"t": "MPRT",
+"u": 0,
+"size": 164639
+},
+"FWB": {
+"n": "National Association of Free Will Baptists",
+"t": "EVAN",
+"u": 0,
+"size": 156895
+},
+"VINE": {
+"n": "Vineyard USA",
+"t": "EVAN",
+"u": 0,
+"size": 155836
+},
+"VCN": {
+"n": "Venture Church Network (formerly CBAmerica)",
+"t": "EVAN",
+"u": 0,
+"size": 150005
+},
+"ECOV": {
+"n": "Evangelical Covenant Church, The",
+"t": "EVAN",
+"u": 0,
+"size": 147337
+},
+"ABA": {
+"n": "American Baptist Association",
+"t": "EVAN",
+"u": 0,
+"size": 146820
+},
+"SALV": {
+"n": "Salvation Army",
+"t": "EVAN",
+"u": 0,
+"size": 141098
+},
+"FGB": {
+"n": "Full Gospel Baptist Church Fellowship",
+"t": "BPRT",
+"u": 0,
+"size": 138354
+},
+"CRC": {
+"n": "Christian Reformed Church in North America",
+"t": "EVAN",
+"u": 0,
+"size": 137166
+},
+"GARB": {
+"n": "General Association of Regular Baptist Churches",
+"t": "EVAN",
+"u": 0,
+"size": 129997
+},
+"EPC": {
+"n": "Evangelical Presbyterian Church",
+"t": "EVAN",
+"u": 0,
+"size": 125751
+},
+"BMAA": {
+"n": "Baptist Missionary Association of America",
+"t": "EVAN",
+"u": 0,
+"size": 125002
+},
+"NALC": {
+"n": "North American Lutheran Church",
+"t": "EVAN",
+"u": 0,
+"size": 124999
+},
+"ECOP": {
+"n": "ECO: A Covenant Order of Evangelical Presbyterians",
+"t": "EVAN",
+"u": 0,
+"size": 120001
+},
+"ACNA": {
+"n": "Anglican Church in North America",
+"t": "EVAN",
+"u": 0,
+"size": 119996
+},
+"CBR": {
+"n": "Church of the Brethren",
+"t": "EVAN",
+"u": 0,
+"size": 109288
+},
+"CBC": {
+"n": "Christian Brethren (Plymouth Brethren)",
+"t": "EVAN",
+"u": 1,
+"size": 100920
+},
+"JAIN": {
+"n": "Jain",
+"t": "OTH",
+"u": 0,
+"size": 100004
+},
+"PCC": {
+"n": "Pentecostal Church of God",
+"t": "EVAN",
+"u": 0,
+"size": 99997
+},
+"CCFC": {
+"n": "Calvary Chapel Fellowship Churches",
+"t": "EVAN",
+"u": 0,
+"size": 96999
+},
+"ETHO": {
+"n": "Ethiopian Orthodox",
+"t": "ORTH",
+"u": 0,
+"size": 96374
+},
+"ARM": {
+"n": "Armenian Church of North America (Catholicosate of Etchmiadzin)",
+"t": "ORTH",
+"u": 0,
+"size": 95207
+},
+"CGP": {
+"n": "Church of God of Prophecy",
+"t": "EVAN",
+"u": 0,
+"size": 90002
+},
+"COC": {
+"n": "Community of Christ",
+"t": "EVAN",
+"u": 0,
+"size": 89997
+},
+"CAF": {
+"n": "Church of Our Lord Jesus Christ of the Apostolic Faith, Inc.",
+"t": "BPRT",
+"u": 0,
+"size": 85938
+},
+"UNTY": {
+"n": "Unity Churches, Association of",
+"t": "OTH",
+"u": 0,
+"size": 79999
+},
+"CJ": {
+"n": "Chabad-Lubavitch centers",
+"t": "OTH",
+"u": 1,
+"size": 76160
+},
+"FMC": {
+"n": "Free Methodist Church of North America",
+"t": "EVAN",
+"u": 0,
+"size": 75217
+},
+"OCA": {
+"n": "Orthodox Church in America",
+"t": "ORTH",
+"u": 0,
+"size": 74449
+},
+"AOCA": {
+"n": "Antiochian Orthodox Christian Archdiocese of North America",
+"t": "ORTH",
+"u": 0,
+"size": 71216
+},
+"MENN": {
+"n": "Mennonite Church USA",
+"t": "EVAN",
+"u": 0,
+"size": 71058
+},
+"CUMB": {
+"n": "Cumberland Presbyterian Church",
+"t": "EVAN",
+"u": 0,
+"size": 64901
+},
+"SERB": {
+"n": "Serbian Orthodox Church in North America",
+"t": "ORTH",
+"u": 0,
+"size": 59508
+},
+"MISS": {
+"n": "Missionary Church, The",
+"t": "EVAN",
+"u": 0,
+"size": 57638
+},
+"PAW": {
+"n": "Pentecostal Assemblies of the World, Inc.",
+"t": "BPRT",
+"u": 0,
+"size": 54934
+},
+"ICC": {
+"n": "International Churches of Christ",
+"t": "EVAN",
+"u": 0,
+"size": 53612
+},
+"CCON": {
+"n": "Conservative Congregational Christian Conference",
+"t": "EVAN",
+"u": 0,
+"size": 51112
+},
+"CCS": {
+"n": "Church of Christ, Scientist",
+"t": "OTH",
+"u": 0,
+"size": 49997
+},
+"USMB": {
+"n": "U.S. Mennonite Brethren",
+"t": "EVAN",
+"u": 0,
+"size": 43308
+},
+"PBA": {
+"n": "Primitive Baptists (Old School associations)",
+"t": "EVAN",
+"u": 1,
+"size": 42196
+},
+"NACC": {
+"n": "National Association of Congregational Christian Churches",
+"t": "MPRT",
+"u": 0,
+"size": 41582
+},
+"EO": {
+"n": "Eritrean Orthodox",
+"t": "ORTH",
+"u": 0,
+"size": 41456
+},
+"NABC": {
+"n": "North American Baptist Conference",
+"t": "EVAN",
+"u": 0,
+"size": 39997
+},
+"RJUD": {
+"n": "Reconstructionist Judaism",
+"t": "OTH",
+"u": 0,
+"size": 39441
+},
+"LOCCH": {
+"n": "Local Churches (Witness Lee)",
+"t": "EVAN",
+"u": 0,
+"size": 38400
+},
+"ARPC": {
+"n": "Associate Reformed Presbyterian Church",
+"t": "EVAN",
+"u": 0,
+"size": 36999
+},
+"AFLC": {
+"n": "Association of Free Lutheran Congregations",
+"t": "EVAN",
+"u": 0,
+"size": 35804
+},
+"AACA": {
+"n": "Armenian Apostolic Church of America (Catholicosate of Cilicia)",
+"t": "ORTH",
+"u": 0,
+"size": 35565
+},
+"NPBC": {
+"n": "National Primitive Baptist Convention, USA",
+"t": "BPRT",
+"u": 0,
+"size": 35426
+},
+"EFCI": {
+"n": "Evangelical Friends Church International",
+"t": "EVAN",
+"u": 0,
+"size": 34960
+},
+"GAGB": {
+"n": "General Association of General Baptists",
+"t": "EVAN",
+"u": 0,
+"size": 33916
+},
+"OPC": {
+"n": "Orthodox Presbyterian Church",
+"t": "EVAN",
+"u": 0,
+"size": 32994
+},
+"CHGN": {
+"n": "Churches of God, General Conference",
+"t": "EVAN",
+"u": 0,
+"size": 31228
+},
+"OBSC": {
+"n": "Open Bible Standard Churches, Inc.",
+"t": "EVAN",
+"u": 0,
+"size": 31068
+},
+"NWAP": {
+"n": "New Apostolic Church of North America, National Organization of the",
+"t": "OTH",
+"u": 0,
+"size": 29992
+},
+"ELIM": {
+"n": "Elim Fellowship",
+"t": "EVAN",
+"u": 0,
+"size": 29160
+},
+"FGC": {
+"n": "Friends General Conference",
+"t": "MPRT",
+"u": 0,
+"size": 27722
+},
+"CF": {
+"n": "ARDA code CF (name not identified)",
+"t": "MPRT",
+"u": 1,
+"size": 26800
+},
+"CGCM": {
+"n": "Church of God in Christ, Mennonite",
+"t": "EVAN",
+"u": 0,
+"size": 25897
+},
+"BCC": {
+"n": "Brethren in Christ Church",
+"t": "EVAN",
+"u": 0,
+"size": 25001
+},
+"TCOG": {
+"n": "The Church of God (Holiness/Pentecostal)",
+"t": "EVAN",
+"u": 1,
+"size": 24480
+},
+"OFWB": {
+"n": "Convention of Original Free Will Baptists",
+"t": "EVAN",
+"u": 0,
+"size": 23490
+},
+"ROOR": {
+"n": "Russian Orthodox Church Outside of Russia",
+"t": "ORTH",
+"u": 0,
+"size": 23360
+},
+"CHC": {
+"n": "Congregational Holiness Church",
+"t": "EVAN",
+"u": 0,
+"size": 22560
+},
+"CCCU": {
+"n": "Churches of Christ in Christian Union",
+"t": "EVAN",
+"u": 0,
+"size": 22320
+},
+"UHPR": {
+"n": "United House of Prayer for All People",
+"t": "BPRT",
+"u": 0,
+"size": 21857
+},
+"MOSC": {
+"n": "Malankara Orthodox Syrian Church",
+"t": "ORTH",
+"u": 0,
+"size": 21722
+},
+"BWC": {
+"n": "ARDA code BWC (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 21718
+},
+"GCI": {
+"n": "Grace Communion International",
+"t": "EVAN",
+"u": 0,
+"size": 21600
+},
+"CUBC": {
+"n": "Church of the United Brethren in Christ",
+"t": "EVAN",
+"u": 0,
+"size": 21222
+},
+"CGF": {
+"n": "Church of God by Faith, Inc.",
+"t": "EVAN",
+"u": 0,
+"size": 20280
+},
+"PNCC": {
+"n": "Polish National Catholic Church",
+"t": "CATH",
+"u": 0,
+"size": 19998
+},
+"ACCA": {
+"n": "Apostolic Christian Church of America, Inc.",
+"t": "EVAN",
+"u": 0,
+"size": 19557
+},
+"WMC": {
+"n": "Weaverland Mennonite Conference",
+"t": "EVAN",
+"u": 0,
+"size": 18573
+},
+"MVNO": {
+"n": "Moravian Church in America--Northern Province",
+"t": "MPRT",
+"u": 0,
+"size": 18098
+},
+"ACC": {
+"n": "Advent Christian Church",
+"t": "EVAN",
+"u": 0,
+"size": 17780
+},
+"UHCA": {
+"n": "United Holy Church of America, Inc.",
+"t": "BPRT",
+"u": 0,
+"size": 17589
+},
+"MOC": {
+"n": "Macedonian Orthodox Church: American Diocese",
+"t": "ORTH",
+"u": 0,
+"size": 17325
+},
+"ELS": {
+"n": "Evangelical Lutheran Synod",
+"t": "EVAN",
+"u": 0,
+"size": 16536
+},
+"CMCO": {
+"n": "Conservative Mennonite Conference",
+"t": "EVAN",
+"u": 0,
+"size": 16493
+},
+"CLGCW": {
+"n": "Church of the Living God, Christian Workers for Fellowship",
+"t": "BPRT",
+"u": 0,
+"size": 16350
+},
+"URC": {
+"n": "United Reformed Churches in North America",
+"t": "EVAN",
+"u": 0,
+"size": 15541
+},
+"ZORO": {
+"n": "Zoroastrian",
+"t": "OTH",
+"u": 0,
+"size": 15006
+},
+"CMC": {
+"n": "Congregational Methodist Church",
+"t": "EVAN",
+"u": 0,
+"size": 14999
+},
+"UOC": {
+"n": "Ukrainian Orthodox Church of the USA",
+"t": "ORTH",
+"u": 0,
+"size": 14971
+},
+"UCG": {
+"n": "United Church of God, an International Association",
+"t": "OTH",
+"u": 0,
+"size": 14880
+},
+"CCH": {
+"n": "Church of Christ (Holiness), U.S.A.",
+"t": "EVAN",
+"u": 0,
+"size": 14880
+},
+"ECC": {
+"n": "Evangelical Congregational Church, The",
+"t": "EVAN",
+"u": 0,
+"size": 14640
+},
+"BFC": {
+"n": "Bible Fellowship Church",
+"t": "EVAN",
+"u": 0,
+"size": 14333
+},
+"MVSO": {
+"n": "Moravian Church in America--Southern Province",
+"t": "MPRT",
+"u": 0,
+"size": 14291
+},
+"IBC": {
+"n": "New Testament Association of Independent Baptist Churches",
+"t": "EVAN",
+"u": 0,
+"size": 14280
+},
+"CPCA": {
+"n": "Cumberland Presbyterian Church in America",
+"t": "BPRT",
+"u": 0,
+"size": 14245
+},
+"FUM": {
+"n": "Friends United Meeting",
+"t": "MPRT",
+"u": 0,
+"size": 14138
+},
+"EAR": {
+"n": "Evangelical Association of Reformed and Congregational Christian Churches",
+"t": "EVAN",
+"u": 0,
+"size": 13680
+},
+"REC": {
+"n": "Reformed Episcopal Church",
+"t": "EVAN",
+"u": 0,
+"size": 13680
+},
+"GGF": {
+"n": "Grace Gospel Fellowship",
+"t": "EVAN",
+"u": 0,
+"size": 12960
+},
+"BCA": {
+"n": "Brethren Church, The (Ashland, Ohio)",
+"t": "EVAN",
+"u": 0,
+"size": 12720
+},
+"ALBP": {
+"n": "Alliance of Baptists",
+"t": "MPRT",
+"u": 0,
+"size": 12200
+},
+"SOCA": {
+"n": "Syriac Orthodox Church of Antioch",
+"t": "ORTH",
+"u": 0,
+"size": 12088
+},
+"AALC": {
+"n": "American Association of Lutheran Churches",
+"t": "EVAN",
+"u": 0,
+"size": 12006
+},
+"CLBA": {
+"n": "Church of the Lutheran Brethren of America",
+"t": "EVAN",
+"u": 0,
+"size": 12004
+},
+"CGMA": {
+"n": "Church of God, Mountain Assembly, Inc.",
+"t": "EVAN",
+"u": 0,
+"size": 11400
+},
+"EPMC": {
+"n": "Eastern Pennsylvania Mennonite Church",
+"t": "EVAN",
+"u": 0,
+"size": 11193
+},
+"FCA": {
+"n": "Fellowship of Christian Assemblies",
+"t": "EVAN",
+"u": 0,
+"size": 11160
+},
+"BMC": {
+"n": "Bible Methodist Connection of Churches",
+"t": "EVAN",
+"u": 0,
+"size": 11160
+},
+"CG7D": {
+"n": "Church of God (Seventh Day)",
+"t": "EVAN",
+"u": 0,
+"size": 10999
+},
+"ENAT": {
+"n": "ARDA code ENAT (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 10200
+},
+"BAMC": {
+"n": "Beachy Amish Mennonite Churches",
+"t": "EVAN",
+"u": 0,
+"size": 10093
+},
+"EMC": {
+"n": "Evangelical Methodist Church",
+"t": "EVAN",
+"u": 0,
+"size": 9960
+},
+"EVCH": {
+"n": "Evangelical Church, The",
+"t": "EVAN",
+"u": 0,
+"size": 9809
+},
+"FEC": {
+"n": "Fellowship of Evangelical Churches",
+"t": "EVAN",
+"u": 0,
+"size": 9777
+},
+"ROC": {
+"n": "Patriarchal Parishes of the Russian Orthodox Church in the USA",
+"t": "ORTH",
+"u": 0,
+"size": 9773
+},
+"CREC": {
+"n": "Communion of Reformed Evangelical Churches",
+"t": "EVAN",
+"u": 0,
+"size": 9720
+},
+"SMC": {
+"n": "Southern Methodist Church",
+"t": "EVAN",
+"u": 0,
+"size": 8760
+},
+"HGAAA": {
+"n": "ARDA code HGAAA (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 8640
+},
+"IJUD": {
+"n": "Judaism, other / independent congregations",
+"t": "OTH",
+"u": 1,
+"size": 8486
+},
+"PRCA": {
+"n": "Protestant Reformed Churches in America",
+"t": "EVAN",
+"u": 0,
+"size": 8411
+},
+"SCHG2": {
+"n": "Hutterian Brethren, Schmiedeleut Group 2",
+"t": "EVAN",
+"u": 0,
+"size": 8310
+},
+"INTF": {
+"n": "International Fellowship of Christian Assemblies",
+"t": "EVAN",
+"u": 0,
+"size": 8280
+},
+"CCNA": {
+"n": "Christian Church of North America",
+"t": "EVAN",
+"u": 0,
+"size": 8280
+},
+"MCC": {
+"n": "Metropolitan Community Churches, Universal Fellowship of",
+"t": "MPRT",
+"u": 0,
+"size": 8156
+},
+"FRND": {
+"n": "Friends General Conference and Friends United Meeting, dually aligned meetings",
+"t": "MPRT",
+"u": 0,
+"size": 8102
+},
+"UCMN": {
+"n": "Unaffiliated Conservative Mennonite",
+"t": "EVAN",
+"u": 1,
+"size": 7975
+},
+"SVGC": {
+"n": "Sovereign Grace Churches",
+"t": "EVAN",
+"u": 0,
+"size": 7800
+},
+"UAMEC": {
+"n": "Union American Methodist Episcopal Church",
+"t": "BPRT",
+"u": 0,
+"size": 7650
+},
+"NFMC": {
+"n": "Nationwide Fellowship Mennonite Churches",
+"t": "EVAN",
+"u": 0,
+"size": 7508
+},
+"ACRO": {
+"n": "American Carpatho-Russian Orthodox Diocese",
+"t": "ORTH",
+"u": 0,
+"size": 7171
+},
+"PMC": {
+"n": "Primitive Methodist Church in the U.S.A.",
+"t": "EVAN",
+"u": 0,
+"size": 7080
+},
+"CHRD": {
+"n": "Christadelphians",
+"t": "OTH",
+"u": 0,
+"size": 7003
+},
+"CLC": {
+"n": "Church of the Lutheran Confession",
+"t": "EVAN",
+"u": 0,
+"size": 6998
+},
+"BFCH": {
+"n": "ARDA code BFCH (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 6960
+},
+"MALA": {
+"n": "Malankara Archdiocese of the Syrian Orthodox Church in North America",
+"t": "ORTH",
+"u": 0,
+"size": 6828
+},
+"ICCEC": {
+"n": "International Communion of the Charismatic Episcopal Church",
+"t": "EVAN",
+"u": 0,
+"size": 6720
+},
+"CGAF": {
+"n": "Church of God of the Apostolic Faith, Inc.",
+"t": "EVAN",
+"u": 0,
+"size": 6720
+},
+"RPNA": {
+"n": "Reformed Presbyterian Church of North America",
+"t": "EVAN",
+"u": 0,
+"size": 6647
+},
+"OGBB": {
+"n": "Old German Baptist Brethren",
+"t": "EVAN",
+"u": 0,
+"size": 6644
+},
+"AFMC": {
+"n": "Apostolic Faith Mission (Portland, Oregon)",
+"t": "EVAN",
+"u": 1,
+"size": 6480
+},
+"BMA": {
+"n": "Biblical Mennonite Alliance",
+"t": "EVAN",
+"u": 0,
+"size": 6339
+},
+"ROAA": {
+"n": "Romanian Orthodox Archdiocese in the Americas",
+"t": "ORTH",
+"u": 0,
+"size": 6289
+},
+"CLGPG": {
+"n": "Church of the Living God, the Pillar and Ground of the Truth",
+"t": "BPRT",
+"u": 0,
+"size": 6150
+},
+"CGOC": {
+"n": "Orthodox jurisdiction (CGOC)",
+"t": "ORTH",
+"u": 1,
+"size": 6053
+},
+"ALCA": {
+"n": "Apostolic Lutheran Church of America",
+"t": "EVAN",
+"u": 0,
+"size": 6000
+},
+"IPCC": {
+"n": "International Pentecostal Church of Christ",
+"t": "EVAN",
+"u": 0,
+"size": 5880
+},
+"FGAI": {
+"n": "Full Gospel Assemblies International",
+"t": "EVAN",
+"u": 1,
+"size": 5880
+},
+"ICCC": {
+"n": "International Council of Community Churches",
+"t": "MPRT",
+"u": 0,
+"size": 5700
+},
+"ANCC": {
+"n": "ARDA code ANCC (name not identified)",
+"t": "OTH",
+"u": 1,
+"size": 5680
+},
+"APA": {
+"n": "Anglican Province of America",
+"t": "MPRT",
+"u": 0,
+"size": 5600
+},
+"MMTC": {
+"n": "Malankara Mar Thoma Syrian Church",
+"t": "OTH",
+"u": 0,
+"size": 5531
+},
+"BULG": {
+"n": "Bulgarian Eastern Orthodox Diocese of the USA, Canada and Australia",
+"t": "ORTH",
+"u": 0,
+"size": 5386
+},
+"CJCB": {
+"n": "Church of Jesus Christ (Bickertonite)",
+"t": "OTH",
+"u": 0,
+"size": 5120
+},
+"CCC": {
+"n": "Congregational Christian Churches, Additional (not part of any national CCC body)",
+"t": "MPRT",
+"u": 0,
+"size": 5118
+},
+"RBN": {
+"n": "Reformed Baptist Network",
+"t": "EVAN",
+"u": 0,
+"size": 5040
+},
+"NSAC": {
+"n": "National Spiritualist Association of Churches",
+"t": "OTH",
+"u": 0,
+"size": 5040
+},
+"RZUAP": {
+"n": "Reformed Zion Union Apostolic Church",
+"t": "BPRT",
+"u": 0,
+"size": 4784
+},
+"LHUTT": {
+"n": "Hutterian Brethren, Lehrerleut",
+"t": "EVAN",
+"u": 0,
+"size": 4754
+},
+"SDB": {
+"n": "Seventh Day Baptist General Conference, USA and Canada",
+"t": "EVAN",
+"u": 0,
+"size": 4512
+},
+"ANCA": {
+"n": "Anglican Church in America",
+"t": "MPRT",
+"u": 1,
+"size": 4400
+},
+"UMJC": {
+"n": "Union of Messianic Jewish Congregations",
+"t": "OTH",
+"u": 0,
+"size": 4400
+},
+"UAFWBD": {
+"n": "United American Free Will Baptist Denomination",
+"t": "BPRT",
+"u": 0,
+"size": 4350
+},
+"IFBC": {
+"n": "International Fellowship of Bible Churches",
+"t": "EVAN",
+"u": 0,
+"size": 4320
+},
+"KCC": {
+"n": "ARDA code KCC (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 4200
+},
+"TAM": {
+"n": "Tampico Amish Mennonite",
+"t": "EVAN",
+"u": 0,
+"size": 4092
+},
+"BHC": {
+"n": "ARDA code BHC (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 4080
+},
+"FBHCA": {
+"n": "Fire Baptized Holiness Church of God of the Americas",
+"t": "EVAN",
+"u": 0,
+"size": 4080
+},
+"PRPB": {
+"n": "ARDA code PRPB (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 3960
+},
+"ALJC": {
+"n": "Assemblies of the Lord Jesus Christ",
+"t": "EVAN",
+"u": 0,
+"size": 3960
+},
+"APCK": {
+"n": "Anglican Province of Christ the King",
+"t": "MPRT",
+"u": 0,
+"size": 3900
+},
+"REMCM": {
+"n": "ARDA code REMCM (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 3840
+},
+"PFWB": {
+"n": "Pentecostal Free Will Baptist Church, Inc.",
+"t": "EVAN",
+"u": 0,
+"size": 3840
+},
+"MAMF": {
+"n": "Mid-Atlantic Mennonite Fellowship",
+"t": "EVAN",
+"u": 0,
+"size": 3740
+},
+"STMC": {
+"n": "Stauffer Mennonite Church",
+"t": "EVAN",
+"u": 1,
+"size": 3740
+},
+"ELDNA": {
+"n": "Evangelical Lutheran Diocese of North America",
+"t": "EVAN",
+"u": 0,
+"size": 3720
+},
+"UNCH": {
+"n": "ARDA code UNCH (name not identified)",
+"t": "OTH",
+"u": 1,
+"size": 3600
+},
+"RCUS": {
+"n": "Reformed Church in the United States",
+"t": "EVAN",
+"u": 0,
+"size": 3550
+},
+"TWTRIB": {
+"n": "ARDA code TWTRIB (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 3480
+},
+"OGBBN": {
+"n": "Old German Baptist Brethren, New Conference",
+"t": "EVAN",
+"u": 0,
+"size": 3430
+},
+"PBED": {
+"n": "Primitive Baptists, Eastern District Association of",
+"t": "EVAN",
+"u": 0,
+"size": 3404
+},
+"NALCA": {
+"n": "ARDA code NALCA (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 3360
+},
+"LLC": {
+"n": "Laestadian Lutheran Church",
+"t": "EVAN",
+"u": 0,
+"size": 3360
+},
+"GCNJ": {
+"n": "General Church of the New Jerusalem",
+"t": "OTH",
+"u": 0,
+"size": 3360
+},
+"BPC": {
+"n": "Bible Presbyterian Church (General Synod)",
+"t": "EVAN",
+"u": 0,
+"size": 3120
+},
+"PIMC": {
+"n": "Pilgrim Mennonite Conference",
+"t": "EVAN",
+"u": 0,
+"size": 3096
+},
+"WFMC": {
+"n": "Washington-Franklin Mennonite Conference",
+"t": "EVAN",
+"u": 0,
+"size": 3096
+},
+"CBAM": {
+"n": "Amish Mennonite fellowship (Tennessee/Kentucky)",
+"t": "EVAN",
+"u": 1,
+"size": 3009
+},
+"CGGC": {
+"n": "Church of God General Conference",
+"t": "EVAN",
+"u": 0,
+"size": 2942
+},
+"UNBR": {
+"n": "Unity of the Brethren",
+"t": "EVAN",
+"u": 0,
+"size": 2880
+},
+"VEDSOC": {
+"n": "Vedanta Society",
+"t": "OTH",
+"u": 0,
+"size": 2880
+},
+"KMF": {
+"n": "Keystone Mennonite Fellowship",
+"t": "EVAN",
+"u": 0,
+"size": 2821
+},
+"KCUSA": {
+"n": "Knanaya Syrian Orthodox parishes (USA)",
+"t": "ORTH",
+"u": 1,
+"size": 2817
+},
+"MCF": {
+"n": "Mennonite Christian Fellowship",
+"t": "EVAN",
+"u": 0,
+"size": 2759
+},
+"ECTHCO": {
+"n": "ARDA code ECTHCO (name not identified)",
+"t": "OTH",
+"u": 1,
+"size": 2757
+},
+"ACF": {
+"n": "Anabaptist / Amish Christian Fellowship",
+"t": "EVAN",
+"u": 1,
+"size": 2616
+},
+"EMCH": {
+"n": "Episcopal Missionary Church",
+"t": "MPRT",
+"u": 0,
+"size": 2600
+},
+"SCHW": {
+"n": "Schwenkfelder Church",
+"t": "EVAN",
+"u": 0,
+"size": 2471
+},
+"APCF": {
+"n": "Apostolic Christian Church (fellowship)",
+"t": "EVAN",
+"u": 1,
+"size": 2453
+},
+"IYMF": {
+"n": "Independent Yearly Meetings of Friends",
+"t": "MPRT",
+"u": 0,
+"size": 2417
+},
+"MVAK": {
+"n": "Moravian Church in America, Alaska Province",
+"t": "MPRT",
+"u": 0,
+"size": 2400
+},
+"UECNA": {
+"n": "United Episcopal Church of North America",
+"t": "MPRT",
+"u": 0,
+"size": 2400
+},
+"UCAM": {
+"n": "Unaffiliated Conservative Amish Mennonite Church",
+"t": "EVAN",
+"u": 0,
+"size": 2315
+},
+"ADC": {
+"n": "Anabaptist church (Ohio/Indiana)",
+"t": "EVAN",
+"u": 1,
+"size": 2293
+},
+"COCH": {
+"n": "ARDA code COCH (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 2280
+},
+"AEU": {
+"n": "American Ethical Union (Ethical Culture)",
+"t": "OTH",
+"u": 0,
+"size": 2240
+},
+"BRUD": {
+"n": "Bruderhof Communities, Inc.",
+"t": "EVAN",
+"u": 0,
+"size": 2203
+},
+"COGA": {
+"n": "Church of God (Apostolic)",
+"t": "EVAN",
+"u": 1,
+"size": 2160
+},
+"CSHC": {
+"n": "ARDA code CSHC (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 2160
+},
+"VANPR": {
+"n": "ARDA code VANPR (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 2160
+},
+"FEBC": {
+"n": "Fellowship of Evangelical Bible Churches",
+"t": "EVAN",
+"u": 0,
+"size": 2040
+},
+"HCOG": {
+"n": "ARDA code HCOG (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 2040
+},
+"MMFE": {
+"n": "Mennonite fellowship (Midwest)",
+"t": "EVAN",
+"u": 1,
+"size": 2022
+},
+"MAM": {
+"n": "Maranatha Amish Mennonite",
+"t": "EVAN",
+"u": 0,
+"size": 1983
+},
+"NERC": {
+"n": "Netherlands Reformed Congregations",
+"t": "EVAN",
+"u": 0,
+"size": 1920
+},
+"CYFR": {
+"n": "Conservative Yearly Meetings of Friends",
+"t": "EVAN",
+"u": 0,
+"size": 1919
+},
+"DHC": {
+"n": "Diocese of the Holy Cross",
+"t": "MPRT",
+"u": 0,
+"size": 1900
+},
+"OAC": {
+"n": "Orthodox Anglican Communion",
+"t": "MPRT",
+"u": 1,
+"size": 1900
+},
+"IBAORB": {
+"n": "Old Regular Baptists, Indian Bottom Association",
+"t": "EVAN",
+"u": 0,
+"size": 1861
+},
+"ACCNE": {
+"n": "Apostolic Christian Church (Nazarean), Eastern",
+"t": "EVAN",
+"u": 1,
+"size": 1820
+},
+"OCG": {
+"n": "(Original) Church of God",
+"t": "EVAN",
+"u": 0,
+"size": 1800
+},
+"RPHP": {
+"n": "Reformed Presbyterian Church Hanover Presbytery",
+"t": "EVAN",
+"u": 0,
+"size": 1800
+},
+"BMAI": {
+"n": "Baptist Missionary Association (independent)",
+"t": "EVAN",
+"u": 1,
+"size": 1800
+},
+"FFBC": {
+"n": "ARDA code FFBC (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 1800
+},
+"NAORCC": {
+"n": "North American Old Roman Catholic Church",
+"t": "CATH",
+"u": 1,
+"size": 1800
+},
+"AEC": {
+"n": "Armenian Evangelical Churches (Additional)",
+"t": "EVAN",
+"u": 0,
+"size": 1800
+},
+"TAO": {
+"n": "Tao",
+"t": "OTH",
+"u": 0,
+"size": 1760
+},
+"COGSC": {
+"n": "Church of God and Saints of Christ",
+"t": "OTH",
+"u": 0,
+"size": 1760
+},
+"WMCOI": {
+"n": "Wisler Mennonite Church, Ohio-Indiana",
+"t": "EVAN",
+"u": 1,
+"size": 1753
+},
+"HOOMC": {
+"n": "Hoover Old Order Mennonite Church",
+"t": "EVAN",
+"u": 0,
+"size": 1713
+},
+"BFMC": {
+"n": "Bethel / Beachy-related Mennonite fellowship",
+"t": "EVAN",
+"u": 1,
+"size": 1600
+},
+"CPCH": {
+"n": "ARDA code CPCH (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 1560
+},
+"ARBC": {
+"n": "Association of Reformed Baptist Churches of America",
+"t": "EVAN",
+"u": 0,
+"size": 1560
+},
+"DUBC": {
+"n": "Dunkard Brethren Church",
+"t": "EVAN",
+"u": 0,
+"size": 1523
+},
+"APCNA": {
+"n": "ARDA code APCNA (name not identified)",
+"t": "MPRT",
+"u": 1,
+"size": 1500
+},
+"NCCC": {
+"n": "ARDA code NCCC (name not identified)",
+"t": "BPRT",
+"u": 1,
+"size": 1500
+},
+"ELCMNA": {
+"n": "Evangelical Lutheran Conference & Ministerium of North America",
+"t": "EVAN",
+"u": 0,
+"size": 1440
+},
+"RPC": {
+"n": "ARDA code RPC (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 1440
+},
+"FPC": {
+"n": "Free Presbyterian Church of North America",
+"t": "EVAN",
+"u": 0,
+"size": 1440
+},
+"UAMMEN": {
+"n": "Unaffiliated Amish Mennonite",
+"t": "EVAN",
+"u": 1,
+"size": 1421
+},
+"DH": {
+"n": "Hutterian Brethren, Dariusleut",
+"t": "EVAN",
+"u": 0,
+"size": 1409
+},
+"ACCNW": {
+"n": "Apostolic Christian Church (Nazarean), Western",
+"t": "EVAN",
+"u": 1,
+"size": 1322
+},
+"STHMC": {
+"n": "Mennonite church (Shenandoah Valley)",
+"t": "EVAN",
+"u": 1,
+"size": 1307
+},
+"GOP": {
+"n": "Georgian Orthodox Parishes in the United States",
+"t": "ORTH",
+"u": 0,
+"size": 1215
+},
+"SICC": {
+"n": "ARDA code SICC (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 1200
+},
+"SROCC": {
+"n": "Orthodox jurisdiction (SROCC)",
+"t": "ORTH",
+"u": 1,
+"size": 1200
+},
+"LRACH": {
+"n": "ARDA code LRACH (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 1200
+},
+"AAC": {
+"n": "Anglican Catholic Church",
+"t": "MPRT",
+"u": 1,
+"size": 1200
+},
+"LELCA": {
+"n": "Latvian Evangelical Lutheran Church in America",
+"t": "MPRT",
+"u": 0,
+"size": 1200
+},
+"OORCC": {
+"n": "Old Roman Catholic Church (other)",
+"t": "CATH",
+"u": 1,
+"size": 1200
+},
+"EVPR": {
+"n": "ARDA code EVPR (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 1080
+},
+"HMFL": {
+"n": "Mennonite fellowship (Pennsylvania)",
+"t": "EVAN",
+"u": 1,
+"size": 1078
+},
+"WCMF": {
+"n": "Western Conservative Mennonite Fellowship",
+"t": "EVAN",
+"u": 0,
+"size": 997
+},
+"AMC": {
+"n": "Association of Messianic Congregations",
+"t": "OTH",
+"u": 0,
+"size": 960
+},
+"MSOOM": {
+"n": "Old Order Mennonite (Midwest/Stauffer related)",
+"t": "EVAN",
+"u": 1,
+"size": 958
+},
+"AAM": {
+"n": "Ambassadors Amish Mennonite",
+"t": "EVAN",
+"u": 0,
+"size": 923
+},
+"SWED": {
+"n": "Swedenborgian Church",
+"t": "OTH",
+"u": 0,
+"size": 856
+},
+"BAM": {
+"n": "Berea Amish Mennonite",
+"t": "EVAN",
+"u": 0,
+"size": 824
+},
+"NOMC": {
+"n": "New Order Mennonite / Old Order offshoot",
+"t": "EVAN",
+"u": 1,
+"size": 823
+},
+"BIC": {
+"n": "Brethren congregation (Kentucky/Tennessee)",
+"t": "EVAN",
+"u": 1,
+"size": 808
+},
+"REIDM": {
+"n": "Reidenbach Old Order Mennonites",
+"t": "EVAN",
+"u": 0,
+"size": 806
+},
+"HRC": {
+"n": "Heritage Reformed Churches",
+"t": "EVAN",
+"u": 0,
+"size": 803
+},
+"UCTH": {
+"n": "United Catholic Church, Inc.",
+"t": "CATH",
+"u": 0,
+"size": 800
+},
+"ALB": {
+"n": "Albanian Orthodox Diocese of America",
+"t": "ORTH",
+"u": 0,
+"size": 800
+},
+"MBAM": {
+"n": "Midwest Beachy Amish Mennonite",
+"t": "EVAN",
+"u": 0,
+"size": 791
+},
+"HGHCLG": {
+"n": "House of God, which is the Church of the Living God, the Pillar and Ground of the Truth",
+"t": "BPRT",
+"u": 0,
+"size": 750
+},
+"HOC": {
+"n": "Holy Orthodox Church in North America",
+"t": "ORTH",
+"u": 0,
+"size": 749
+},
+"SCHG1": {
+"n": "Hutterian Brethren, Schmiedeleut Group 1",
+"t": "EVAN",
+"u": 0,
+"size": 731
+},
+"FRC": {
+"n": "Federation of Reformed Churches",
+"t": "EVAN",
+"u": 0,
+"size": 720
+},
+"SHNT": {
+"n": "Shinto",
+"t": "OTH",
+"u": 0,
+"size": 720
+},
+"PILM": {
+"n": "Pillar of Fire Ministries",
+"t": "EVAN",
+"u": 0,
+"size": 720
+},
+"CVMC": {
+"n": "Cumberland Valley Mennonite Church",
+"t": "EVAN",
+"u": 1,
+"size": 692
+},
+"OORB": {
+"n": "Old Order River Brethren",
+"t": "EVAN",
+"u": 0,
+"size": 688
+},
+"RIVOOMC": {
+"n": "Old Order Mennonite (Virginia/Ohio)",
+"t": "EVAN",
+"u": 1,
+"size": 686
+},
+"STMIG": {
+"n": "Stauffer Mennonite (splinter group)",
+"t": "EVAN",
+"u": 1,
+"size": 674
+},
+"WMCO": {
+"n": "Wisler Mennonite Church, Ohio",
+"t": "EVAN",
+"u": 1,
+"size": 644
+},
+"LCC": {
+"n": "Liberal Catholic Church",
+"t": "OTH",
+"u": 0,
+"size": 640
+},
+"GPCAC": {
+"n": "Apostolic Christian church (German Apostolic tradition)",
+"t": "EVAN",
+"u": 1,
+"size": 618
+},
+"PRC": {
+"n": "Presbyterian Reformed Church",
+"t": "EVAN",
+"u": 0,
+"size": 600
+},
+"CMCYA": {
+"n": "ARDA code CMCYA (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 600
+},
+"COLC": {
+"n": "ARDA code COLC (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 600
+},
+"FCS": {
+"n": "Free Church of Scotland (Continuing)",
+"t": "EVAN",
+"u": 0,
+"size": 600
+},
+"HCCAR": {
+"n": "Holy Catholic Church, Anglican Rite",
+"t": "MPRT",
+"u": 0,
+"size": 600
+},
+"SAORB": {
+"n": "Old Regular Baptists, Sardis Association",
+"t": "EVAN",
+"u": 1,
+"size": 587
+},
+"UCMNG": {
+"n": "Unaffiliated Conservative Mennonite (other)",
+"t": "EVAN",
+"u": 1,
+"size": 558
+},
+"UFM": {
+"n": "Unaffiliated Friends Meetings",
+"t": "MPRT",
+"u": 0,
+"size": 557
+},
+"LFMC": {
+"n": "Mennonite fellowship (Tennessee/Kentucky/Maine)",
+"t": "EVAN",
+"u": 1,
+"size": 533
+},
+"OVCOOM": {
+"n": "Old Order Mennonite (Virginia Conference)",
+"t": "EVAN",
+"u": 1,
+"size": 531
+},
+"UZC": {
+"n": "United Zion Church",
+"t": "EVAN",
+"u": 0,
+"size": 523
+},
+"SAMC": {
+"n": "Amish Mennonite church (Georgia/South Carolina)",
+"t": "EVAN",
+"u": 1,
+"size": 494
+},
+"RBC": {
+"n": "Reformed Baptist Churches",
+"t": "EVAN",
+"u": 0,
+"size": 480
+},
+"CARC": {
+"n": "Canadian and American Reformed Churches",
+"t": "EVAN",
+"u": 0,
+"size": 480
+},
+"UMWCF": {
+"n": "Mennonite fellowship (Indiana/Ohio/Michigan)",
+"t": "EVAN",
+"u": 1,
+"size": 451
+},
+"BAOC": {
+"n": "Belarusian Autocephalous Orthodox Church",
+"t": "ORTH",
+"u": 1,
+"size": 450
+},
+"OBGO": {
+"n": "Old Brethren German Baptist (Old Order)",
+"t": "EVAN",
+"u": 1,
+"size": 427
+},
+"NNSA": {
+"n": "Amish/Mennonite fellowship (Ohio/Michigan)",
+"t": "EVAN",
+"u": 1,
+"size": 397
+},
+"HMF": {
+"n": "Mennonite fellowship (Ohio/Indiana)",
+"t": "EVAN",
+"u": 1,
+"size": 365
+},
+"HCC": {
+"n": "Anabaptist church (Minnesota/Missouri)",
+"t": "EVAN",
+"u": 1,
+"size": 327
+},
+"AMAN": {
+"n": "Amana Church Society",
+"t": "EVAN",
+"u": 0,
+"size": 321
+},
+"ICB": {
+"n": "Brethren congregation (Pennsylvania)",
+"t": "EVAN",
+"u": 1,
+"size": 312
+},
+"OBGB": {
+"n": "Old Brethren German Baptist",
+"t": "EVAN",
+"u": 1,
+"size": 296
+},
+"OBCA": {
+"n": "Old Brethren Church",
+"t": "EVAN",
+"u": 1,
+"size": 292
+},
+"SRAOTB": {
+"n": "Old Regular / United Baptist association (Kentucky)",
+"t": "EVAN",
+"u": 1,
+"size": 289
+},
+"NCCAB": {
+"n": "Amish-related fellowship (Ohio)",
+"t": "EVAN",
+"u": 1,
+"size": 289
+},
+"OMCH": {
+"n": "Old Mennonite church (Kentucky)",
+"t": "EVAN",
+"u": 1,
+"size": 284
+},
+"OOGBC": {
+"n": "Old Order German Baptist Church",
+"t": "EVAN",
+"u": 0,
+"size": 283
+},
+"CACH": {
+"n": "Christian Apostolic Church",
+"t": "EVAN",
+"u": 0,
+"size": 253
+},
+"OLCC": {
+"n": "ARDA code OLCC (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 240
+},
+"COGF": {
+"n": "ARDA code COGF (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 240
+},
+"WEPC": {
+"n": "ARDA code WEPC (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 240
+},
+"ECTHC": {
+"n": "ARDA code ECTHC (name not identified)",
+"t": "OTH",
+"u": 1,
+"size": 240
+},
+"AMNC": {
+"n": "Amish Mennonite (Pennsylvania/Maryland)",
+"t": "EVAN",
+"u": 1,
+"size": 240
+},
+"APC": {
+"n": "American Presbyterian Church",
+"t": "EVAN",
+"u": 0,
+"size": 240
+},
+"CRPC": {
+"n": "Covenant Reformed Presbyterian Church",
+"t": "EVAN",
+"u": 0,
+"size": 240
+},
+"FRCH": {
+"n": "Free Reformed Church of North America",
+"t": "EVAN",
+"u": 0,
+"size": 240
+},
+"PVOO": {
+"n": "Old Order Mennonite (Virginia, Pleasant View)",
+"t": "EVAN",
+"u": 1,
+"size": 222
+},
+"GBB": {
+"n": "German Baptist Brethren (other)",
+"t": "EVAN",
+"u": 1,
+"size": 177
+},
+"OWMC": {
+"n": "Old Order Wisler-related Mennonite (Kentucky/Missouri)",
+"t": "EVAN",
+"u": 1,
+"size": 152
+},
+"RMC": {
+"n": "Reformed Mennonite Church",
+"t": "EVAN",
+"u": 0,
+"size": 127
+},
+"FPCS": {
+"n": "ARDA code FPCS (name not identified)",
+"t": "EVAN",
+"u": 1,
+"size": 120
+},
+"CHCO": {
+"n": "Church congregation (Kentucky)",
+"t": "EVAN",
+"u": 1,
+"size": 104
+},
+"ILUTHD": {
+"n": "Independent Lutheran Diocese",
+"t": "EVAN",
+"u": 0,
+"size": 100
+},
+"RONA": {
+"n": "Romanian Orthodox (other)",
+"t": "EVAN",
+"u": 1,
+"size": 26
+}
+}
